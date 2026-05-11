@@ -31,10 +31,8 @@ while attempts > 0:
     else:
         attempts -= 1
         print(f"Sorry, '{guess}' is not there.")
-
-# 5. Game Over
 if attempts == 0:
     print("\nGame Over!")
-    print(f"The word was: {secret_word}")
+    print(f"The word was: {secret}")
 
         
